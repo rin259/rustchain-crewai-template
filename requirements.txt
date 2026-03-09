@@ -1,0 +1,17 @@
+# RustChain CrewAI Template Dependencies
+
+# Core
+crewai>=0.28.0
+langchain>=0.1.0
+langchain-community>=0.0.10
+langchain-openai>=0.0.5
+
+# RustChain
+rustchain-langchain>=0.1.0
+
+# Utilities
+python-dotenv>=1.0.0
+requests>=2.25.0
+
+# Optional: For Beacon integration
+# beacon-skill>=0.1.0
